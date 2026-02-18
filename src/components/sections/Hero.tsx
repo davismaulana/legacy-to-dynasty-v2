@@ -21,7 +21,7 @@ const Hero: React.FC = () => {
         <div className="absolute inset-x-0 bottom-[5%] md:bottom-[15%] flex justify-center z-10 opacity-100 md:opacity-0 md:hover:opacity-100 transition-opacity duration-300">
            <Button 
              className="w-[200px] h-[50px] md:w-[300px] md:h-[60px] cursor-pointer"
-             onClick={() => window.open('https://wa.me/6282136880159?text=%23highend', '_blank')} 
+             onClick={() => window.open('https://szfunnel.zenova.id/api/wa/52c7314c-e9b8-406e-aa5a-690d5e83afbb/dataset-26090991457176824', '_blank')} 
            >
              Apply Now
            </Button>

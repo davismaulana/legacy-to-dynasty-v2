@@ -30,7 +30,7 @@ const Navigation: React.FC = () => {
   }, [menuOpen]);
 
   const handleApplyNow = () => {
-    window.open('https://wa.me/6282136880159?text=%23highend', '_blank');
+    window.open('https://szfunnel.zenova.id/api/wa/52c7314c-e9b8-406e-aa5a-690d5e83afbb/dataset-26090991457176824', '_blank');
     setMenuOpen(false);
   };
 

@@ -73,7 +73,7 @@ const ClosingPhilosophy: React.FC = () => {
             variant="primary" 
             size="lg" 
             className="px-10 py-6 text-lg"
-            onClick={() => window.open('https://wa.me/6282136880159?text=%23highend', '_blank')}
+            onClick={() => window.open('https://szfunnel.zenova.id/api/wa/52c7314c-e9b8-406e-aa5a-690d5e83afbb/dataset-26090991457176824', '_blank')}
           >
             Apply for Community Invitation <ArrowRight className="ml-2 w-5 h-5" />
           </Button>

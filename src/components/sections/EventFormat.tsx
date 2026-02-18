@@ -108,7 +108,7 @@ const EventFormat: React.FC = () => {
                     <Button 
                       variant="outline" 
                       className="w-fit border-gold-600 text-gold-400 hover:bg-gold-600 hover:text-white"
-                      onClick={() => window.open('https://wa.me/6282136880159?text=%23highend', '_blank')}
+                      onClick={() => window.open('https://szfunnel.zenova.id/api/wa/52c7314c-e9b8-406e-aa5a-690d5e83afbb/dataset-26090991457176824', '_blank')}
                     >
                       Apply Now <ArrowRight className="ml-2 w-4 h-4" />
                     </Button>
